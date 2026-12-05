@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
   <title id="title">Venkatakrishnan Ramesh profile card</title>
-  <desc id="desc">A dark mode SVG profile card with a stylized portrait, engineering focus areas, selected projects, and contact links.</desc>
+  <desc id="desc">A dark mode SVG profile card with a stylized portrait, current role, focus areas, selected projects, and contact links.</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0%" stop-color="#061018"/>
@@ -2990,7 +2990,7 @@
   <rect x="112" y="104" width="352" height="352" rx="30" fill="none" stroke="url(#accent)" stroke-width="4" filter="url(#glow)"/>
 
   <text x="112" y="507" fill="#8b949e" class="label">Current signal</text>
-  <text x="112" y="548" fill="#f0f6fc" class="copy">IT Associate Engineer - QA</text>
+  <text x="112" y="548" fill="#f0f6fc" class="copy">Senior Software Engineer</text>
   <text x="112" y="583" fill="#c9d1d9" class="small">Palo Alto Networks / Bengaluru</text>
   <text x="112" y="633" fill="#7ee787" class="small">Code. Test. Measure. Improve.</text>
 
@@ -2999,15 +2999,15 @@
     <text x="0" y="86" fill="#f0f6fc" class="title">Venkatakrishnan</text>
     <text x="0" y="154" fill="#f0f6fc" class="title">Ramesh</text>
     <text x="0" y="209" fill="#58a6ff" class="subtitle">AI-focused software engineer</text>
-    <text x="0" y="246" fill="#58a6ff" class="subtitle">automation / cloud security / ML systems</text>
-    <text x="0" y="294" fill="#c9d1d9" class="copy">I build reliable release systems, ML products,</text>
-    <text x="0" y="328" fill="#c9d1d9" class="copy">security tooling, and agentic workflows.</text>
+    <text x="0" y="246" fill="#58a6ff" class="subtitle">platform / security automation / LLMs</text>
+    <text x="0" y="294" fill="#c9d1d9" class="copy">I build AI agents, cloud IAM attack-path tools,</text>
+    <text x="0" y="328" fill="#c9d1d9" class="copy">and long-context LLM infra in pure C.</text>
   </g>
 
   <g transform="translate(548 440)">
     <rect x="0" y="0" width="202" height="78" rx="22" fill="#161b22" stroke="#30363d"/>
     <text x="24" y="32" fill="#8b949e" class="tiny">FOCUS</text>
-    <text x="24" y="59" fill="#f0f6fc" class="small">Automation</text>
+    <text x="24" y="59" fill="#f0f6fc" class="small">AI agents</text>
 
     <rect x="230" y="0" width="202" height="78" rx="22" fill="#161b22" stroke="#30363d"/>
     <text x="254" y="32" fill="#8b949e" class="tiny">RESEARCH</text>
@@ -3015,13 +3015,13 @@
 
     <rect x="460" y="0" width="202" height="78" rx="22" fill="#161b22" stroke="#30363d"/>
     <text x="484" y="32" fill="#8b949e" class="tiny">SYSTEMS</text>
-    <text x="484" y="59" fill="#f0f6fc" class="small">LLM evals</text>
+    <text x="484" y="59" fill="#f0f6fc" class="small">KV cache</text>
   </g>
 
   <g transform="translate(548 555)">
     <text x="0" y="0" fill="#8b949e" class="label">Selected work</text>
-    <text x="0" y="45" fill="#f0f6fc" class="copy">OperationalML / bug2Patch / GymAI / EHRKIT</text>
-    <text x="0" y="88" fill="#7ee787" class="small">venkatakrishnanramesh.netlify.app</text>
+    <text x="0" y="45" fill="#f0f6fc" class="copy">vireo / IAM attack paths / awesome-job-hunt</text>
+    <text x="0" y="88" fill="#7ee787" class="small">github.com/Venkatakrishnan-Ramesh/vireo</text>
     <text x="0" y="124" fill="#58a6ff" class="small">linkedin.com/in/venkatakrishnan-ramesh-997409214</text>
   </g>
 </svg>
